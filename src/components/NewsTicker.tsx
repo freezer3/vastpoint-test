@@ -2,16 +2,12 @@ import type React from 'react';
 
 const NEWS = [
   {
-    text: '🎉 NEWS: vastpoint joins $3m funding round of Grip, Y Combinator-backed robotics startup sorting the world\'s waste.',
-    href: 'https://www.griprobotics.ai',
+    text: '🎉 NEWS: vastpoint joins $3m funding round of Grip (YC S26), building robots that sort food waste.',
+    href: 'https://techfundingnews.com/grip-3m-pre-seed-food-waste-robots/',
   },
   {
     text: '🎉 NEWS: vastpoint joins €5.75m funding round of WaterSense, James Dyson Award-winning water intelligence startup.',
     href: 'https://water-sense.com/news/watersense-raises-5-75m-pre-seed',
-  },
-  {
-    text: '🎉 NEWS: vastpoint joins $6.5m funding round of Tasted, AI-powered restaurant discovery startup.',
-    href: 'https://tech.eu/2026/11/24/polish-foodtech-tasted-raises-65m-as-it-launches-in-los-angeles/',
   },
 ];
 
