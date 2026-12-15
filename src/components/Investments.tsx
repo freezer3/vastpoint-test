@@ -60,7 +60,7 @@ const investments: Investment[] = [
     stage: 'Pre-seed',
     location: 'USA',
     description:
-      'Robots and AI that pick plastic out of organic waste on sorting lines, learning from every pick.',
+      'AI-powered robots that pick plastic out of organic waste on sorting lines, learning from every move.',
     note: '$3M round · 2026',
     link: { href: 'https://www.griprobotics.ai', label: 'griprobotics.ai' },
   },
