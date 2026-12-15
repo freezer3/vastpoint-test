@@ -2,6 +2,10 @@ import type React from 'react';
 
 const NEWS = [
   {
+    text: '🎉 NEWS: vastpoint joins $3m funding round of Grip, Y Combinator-backed robotics startup sorting the world\'s waste.',
+    href: 'https://www.griprobotics.ai',
+  },
+  {
     text: '🎉 NEWS: vastpoint joins €5.75m funding round of WaterSense, James Dyson Award-winning water intelligence startup.',
     href: 'https://water-sense.com/news/watersense-raises-5-75m-pre-seed',
   },

@@ -53,7 +53,17 @@ const investments: Investment[] = [
     note: '€5.75M raised · 2026',
     link: { href: 'https://water-sense.com', label: 'water-sense.com' },
   },
-  { name: null, tba: true, stage: 'Pre-seed', location: 'USA', description: 'Announcement to follow.', note: '2026' },
+  {
+    name: 'Grip',
+    logo: 'logos/grip.png',
+    logoClass: 'inv-logo-stacked inv-logo-compact',
+    stage: 'Pre-seed',
+    location: 'USA',
+    description:
+      'Robots and AI that pick plastic out of organic waste on sorting lines, learning from every pick.',
+    note: '$3M round · 2026',
+    link: { href: 'https://www.griprobotics.ai', label: 'griprobotics.ai' },
+  },
   { name: null, stage: 'Seed', location: 'USA', description: 'Announcement to follow.', note: '2026' },
 ];
 

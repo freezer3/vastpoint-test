@@ -248,6 +248,7 @@
 .inv-minimal .inv-mark { flex: 0 0 auto !important; height: 56px; width: 100%; justify-content: center !important; }
 .inv-minimal .inv-mark img { max-width: min(160px, 100%) !important; max-height: 100%; width: auto; transform: none; }
 .inv-minimal .inv-mark img.inv-logo-stacked { height: 100%; width: auto; max-width: none !important; transform: none; }
+.inv-minimal .inv-mark img.inv-logo-compact { height: 78%; }
 .inv-minimal .inv-undisclosed { border: 0; padding: 0; }
 .inv-minimal .inv-back { transform: none; opacity: 0; }
 .inv-minimal .inv-foot { border-top: 0; padding-top: 0; }
